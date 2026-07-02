@@ -1,0 +1,30 @@
+# ===== 依赖 / 构建产物 =====
+node_modules/
+dist/
+build/
+*.log
+
+# ===== 后端运行时数据（含用户/密码/token/标注）=====
+server/data/            # SQLite 库 + 落盘标注（切勿入公开库）
+*.sqlite
+*.sqlite3
+*.db
+
+# ===== 患者影像数据集（严禁进入公开仓库！）=====
+# manifest / images / hu / guides 等原始 CT 数据由环境变量 DATA_DIR 指向仓库外目录。
+data/
+dataset/
+*.i16
+*.nii
+*.nii.gz
+
+# ===== 环境变量 / 密钥 =====
+.env
+.env.*
+!.env.example
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

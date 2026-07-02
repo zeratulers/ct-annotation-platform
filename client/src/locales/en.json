@@ -1,0 +1,80 @@
+{
+  "app": { "title": "CT Annotation Platform" },
+  "login": {
+    "title": "Sign in",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign in",
+    "error": "Wrong username or password",
+    "hint": "Use the account assigned by your admin"
+  },
+  "nav": { "logout": "Log out", "admin": "Admin", "annotator": "Annotate", "lang": "Language" },
+  "header": { "ct": "CT", "plane": "Plane", "elapsed": "Time on case" },
+  "labelstat": {
+    "checking": "· checking…",
+    "serverHas": "✅ saved on server",
+    "localOnly": "● local only (not uploaded)",
+    "none": "○ not annotated",
+    "offline": "(offline / backend unreachable)"
+  },
+  "roles": {
+    "title": "Labels",
+    "inner": "Inner wall",
+    "outer": "Outer wall",
+    "flow": "Flow: draw inner wall (1 loop) → outer wall (1 loop). Click points → double-click or Enter to close & smooth."
+  },
+  "ops": {
+    "title": "Actions",
+    "delSel": "Delete selected (Del)",
+    "fit": "Reset view (0)",
+    "manualUpload": "⤒ Upload now",
+    "deleteCase": "🗑 Delete this annotation",
+    "confirmDelete": "Delete this plane's annotation from server and local?",
+    "uploading": "uploading…",
+    "uploaded": "☁ uploaded to server",
+    "uploadFail": "⚠ upload failed",
+    "deleted": "annotation deleted",
+    "saveIdle": "uploads on plane switch / manual upload"
+  },
+  "visual": {
+    "title": "Visual",
+    "window": "Window level/width",
+    "display": "Display options",
+    "tips": "Tips"
+  },
+  "preset": { "wall": "Wall", "sharp": "Sharp", "lung": "Lung", "soft": "Soft tissue" },
+  "display": {
+    "fwhm": "FWHM reference lines",
+    "rawVox": "Raw voxels",
+    "mask3d": "Overlay 3D mask (left)",
+    "wallFill": "Wall fill preview",
+    "hideAnn": "Hide annotation mask"
+  },
+  "contours": { "title": "Contours", "points": "pts" },
+  "tips": {
+    "body": "Draw on right; 1 inner/2 outer · Enter close · ⌫/Ctrl+Z undo point · right-click delete contour · Esc cancel · Del delete selected · Ctrl+wheel zoom · middle/space drag pan · hold W snap FWHM inner · hold S snap edge · A/D page"
+  },
+  "preload": { "loading": "Preloading images {{done}}/{{total}}…", "done": "Preload done" },
+  "admin": {
+    "title": "Admin",
+    "overview": "Annotation overview",
+    "users": "User management",
+    "doctor": "Doctor",
+    "nPlanes": "Planes",
+    "nSeries": "CTs",
+    "seriesList": "CTs covered",
+    "totalTime": "Total time",
+    "detail": "Detail",
+    "addOrEdit": "Add / edit user",
+    "username": "Username",
+    "password": "Password (set to change; required for new)",
+    "role": "Role",
+    "roleDoctor": "Doctor",
+    "roleAdmin": "Admin",
+    "save": "Save",
+    "del": "Delete",
+    "confirmDelUser": "Delete user {{user}}?",
+    "created": "Created"
+  },
+  "common": { "backToAnnotator": "← Back to annotate", "loading": "Loading…" }
+}

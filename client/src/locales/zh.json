@@ -1,0 +1,80 @@
+{
+  "app": { "title": "CT 数据标注平台" },
+  "login": {
+    "title": "登录",
+    "username": "用户名 / 工号",
+    "password": "密码",
+    "submit": "登录",
+    "error": "用户名或密码错误",
+    "hint": "请使用管理员分配的账号登录"
+  },
+  "nav": { "logout": "登出", "admin": "管理", "annotator": "标注", "lang": "语言" },
+  "header": { "ct": "CT", "plane": "平面", "elapsed": "本例耗时" },
+  "labelstat": {
+    "checking": "· 校验标注…",
+    "serverHas": "✅ 服务器已有标注",
+    "localOnly": "● 本地有(未上传)",
+    "none": "○ 未标注",
+    "offline": "（离线/后端不可达）"
+  },
+  "roles": {
+    "title": "标签",
+    "inner": "内壁 Inner",
+    "outer": "外壁 Outer",
+    "flow": "流程：先描内壁(1圈)→再描外壁(1圈)。每圈：点多点→双击或 Enter 封口自动平滑。"
+  },
+  "ops": {
+    "title": "操作",
+    "delSel": "删选中(Del)",
+    "fit": "复位视图(0)",
+    "manualUpload": "⤒ 手动上传",
+    "deleteCase": "🗑 删除该例标注",
+    "confirmDelete": "确认从服务器与本地删除该平面的标注？",
+    "uploading": "上传中…",
+    "uploaded": "☁ 已上传服务器",
+    "uploadFail": "⚠ 上传失败",
+    "deleted": "已删除该例标注",
+    "saveIdle": "切图/手动上传时回传服务器"
+  },
+  "visual": {
+    "title": "视觉",
+    "window": "窗宽窗位",
+    "display": "显示选项",
+    "tips": "提示"
+  },
+  "preset": { "wall": "壁窗", "sharp": "锐壁", "lung": "肺窗", "soft": "软组织" },
+  "display": {
+    "fwhm": "半高(FWHM)参考线",
+    "rawVox": "原始体素",
+    "mask3d": "右侧叠加3D mask",
+    "wallFill": "壁填充预览",
+    "hideAnn": "不显示标注mask"
+  },
+  "contours": { "title": "已描轮廓", "points": "点" },
+  "tips": {
+    "body": "右图从0描；1内壁/2外壁 · Enter 封口 · ⌫/Ctrl+Z 撤销点 · 右键删轮廓 · Esc 取消 · Del 删选中 · Ctrl+滚轮 缩放 · 中键/空格拖 平移 · 按住W 吸FWHM内壁 · 按住S 吸亮暗边缘 · A/D 翻页"
+  },
+  "preload": { "loading": "预加载影像 {{done}}/{{total}}…", "done": "预加载完成" },
+  "admin": {
+    "title": "管理后台",
+    "overview": "标注总览",
+    "users": "用户管理",
+    "doctor": "医生",
+    "nPlanes": "平面数",
+    "nSeries": "CT 数",
+    "seriesList": "覆盖 CT",
+    "totalTime": "总耗时",
+    "detail": "明细",
+    "addOrEdit": "新增 / 修改用户",
+    "username": "用户名",
+    "password": "密码(改则填，新用户必填)",
+    "role": "角色",
+    "roleDoctor": "医生",
+    "roleAdmin": "管理员",
+    "save": "保存",
+    "del": "删除",
+    "confirmDelUser": "确认删除用户 {{user}}？",
+    "created": "创建时间"
+  },
+  "common": { "backToAnnotator": "← 返回标注", "loading": "加载中…" }
+}
